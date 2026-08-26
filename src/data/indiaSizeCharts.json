@@ -1,0 +1,72 @@
+{
+  "referenceBrandData": [
+    {
+      "brandId": "fabindia",
+      "brandName": "Fabindia",
+      "category": "Ethnic & Contemporary Kurtas",
+      "description": "Standardized Indian sizing reference for woven cotton & silk kurtas with moderate ease.",
+      "units": "inches",
+      "sizes": [
+        { "size": "XS", "numeric": "32", "bust": 34.0, "waist": 30.0, "hip": 38.0, "shoulder": 14.0, "length": 42.0 },
+        { "size": "S", "numeric": "34", "bust": 36.0, "waist": 32.0, "hip": 40.0, "shoulder": 14.5, "length": 42.5 },
+        { "size": "M", "numeric": "36", "bust": 38.0, "waist": 34.0, "hip": 42.0, "shoulder": 15.0, "length": 43.0 },
+        { "size": "L", "numeric": "38", "bust": 40.0, "waist": 36.0, "hip": 44.0, "shoulder": 15.5, "length": 43.5 },
+        { "size": "XL", "numeric": "40", "bust": 43.0, "waist": 39.0, "hip": 47.0, "shoulder": 16.0, "length": 44.0 },
+        { "size": "XXL", "numeric": "42", "bust": 46.0, "waist": 42.0, "hip": 50.0, "shoulder": 16.5, "length": 44.5 }
+      ]
+    },
+    {
+      "brandId": "biba",
+      "brandName": "Biba",
+      "category": "Ethnic Suit Sets & Anarkalis",
+      "description": "Tailored ethnic wear specs with flared hip allowances and structured busts.",
+      "units": "inches",
+      "sizes": [
+        { "size": "XS", "numeric": "32", "bust": 33.5, "waist": 28.5, "hip": 37.0, "shoulder": 13.75, "length": 44.0 },
+        { "size": "S", "numeric": "34", "bust": 35.5, "waist": 30.5, "hip": 39.0, "shoulder": 14.25, "length": 44.5 },
+        { "size": "M", "numeric": "36", "bust": 37.5, "waist": 32.5, "hip": 41.0, "shoulder": 14.75, "length": 45.0 },
+        { "size": "L", "numeric": "38", "bust": 39.5, "waist": 34.5, "hip": 43.0, "shoulder": 15.25, "length": 45.5 },
+        { "size": "XL", "numeric": "40", "bust": 42.5, "waist": 37.5, "hip": 46.0, "shoulder": 15.75, "length": 46.0 },
+        { "size": "XXL", "numeric": "42", "bust": 45.5, "waist": 40.5, "hip": 49.0, "shoulder": 16.25, "length": 46.5 }
+      ]
+    },
+    {
+      "brandId": "w_for_woman",
+      "brandName": "W for Woman",
+      "category": "Fusion & Contemporary Tops",
+      "description": "Modern fusion silhouette sizing with relaxed armhole and comfort waistbands.",
+      "units": "inches",
+      "sizes": [
+        { "size": "XS", "numeric": "6", "bust": 33.0, "waist": 27.0, "hip": 36.0, "shoulder": 14.0, "length": 25.0 },
+        { "size": "S", "numeric": "8", "bust": 35.0, "waist": 29.0, "hip": 38.0, "shoulder": 14.5, "length": 25.5 },
+        { "size": "M", "numeric": "10", "bust": 37.0, "waist": 31.0, "hip": 40.0, "shoulder": 15.0, "length": 26.0 },
+        { "size": "L", "numeric": "12", "bust": 39.0, "waist": 33.0, "hip": 42.0, "shoulder": 15.5, "length": 26.5 },
+        { "size": "XL", "numeric": "14", "bust": 42.0, "waist": 36.0, "hip": 45.0, "shoulder": 16.0, "length": 27.0 },
+        { "size": "XXL", "numeric": "16", "bust": 45.0, "waist": 39.0, "hip": 48.0, "shoulder": 16.5, "length": 27.5 }
+      ]
+    },
+    {
+      "brandId": "westside",
+      "brandName": "Westside (Nuon/Wardrobe)",
+      "category": "Western Tops, Dresses & Bottoms",
+      "description": "Fast-fashion urban Western fits mirroring global vanity sizing trends.",
+      "units": "inches",
+      "sizes": [
+        { "size": "XS", "numeric": "UK 6", "bust": 32.5, "waist": 26.0, "hip": 35.5, "shoulder": 14.0, "length": 34.0 },
+        { "size": "S", "numeric": "UK 8", "bust": 34.5, "waist": 28.0, "hip": 37.5, "shoulder": 14.5, "length": 34.5 },
+        { "size": "M", "numeric": "UK 10", "bust": 36.5, "waist": 30.0, "hip": 39.5, "shoulder": 15.0, "length": 35.0 },
+        { "size": "L", "numeric": "UK 12", "bust": 38.5, "waist": 32.0, "hip": 41.5, "shoulder": 15.5, "length": 35.5 },
+        { "size": "XL", "numeric": "UK 14", "bust": 41.5, "waist": 35.0, "hip": 44.5, "shoulder": 16.0, "length": 36.0 },
+        { "size": "XXL", "numeric": "UK 16", "bust": 44.5, "waist": 38.0, "hip": 47.5, "shoulder": 16.5, "length": 36.5 }
+      ]
+    }
+  ],
+  "regionalEquivalencies": {
+    "XS": { "US": "0-2", "UK": "4-6", "EU": "32-34", "India": "32 / XS", "Asia": "S (155/80A)" },
+    "S": { "US": "4-6", "UK": "8-10", "EU": "36-38", "India": "34 / S", "Asia": "M (160/84A)" },
+    "M": { "US": "8-10", "UK": "12-14", "EU": "40-42", "India": "36 / M", "Asia": "L (165/88A)" },
+    "L": { "US": "12-14", "UK": "16-18", "EU": "44-46", "India": "38 / L", "Asia": "XL (170/92A)" },
+    "XL": { "US": "16-18", "UK": "20-22", "EU": "48-50", "India": "40 / XL", "Asia": "2XL (175/96A)" },
+    "XXL": { "US": "20-22", "UK": "24-26", "EU": "52-54", "India": "42 / XXL", "Asia": "3XL (180/100A)" }
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ds-modcloth",
+    "name": "ModCloth Sizing & Fit Feedback Corpus",
+    "type": "Historical Return & Fit Dataset",
+    "rowCount": 82790,
+    "status": "connected",
+    "description": "Rich fit ratings (small/fit/large), consumer bust/waist/hip measurements, and detailed sizing reviews.",
+    "lastSync": "2026-08-24T06:00:00Z",
+    "privacyLevel": "Anonymized Consumer Data (Aggregated Priors)"
+  },
+  {
+    "id": "ds-renttherunway",
+    "name": "RentTheRunway Body & Fit Feedback Archive",
+    "type": "E-Commerce Fit & Return Records",
+    "rowCount": 192544,
+    "status": "connected",
+    "description": "Customer body type labels (hourglass, straight, athletic, pear), height/weight records, and garment fit sentiment.",
+    "lastSync": "2026-08-24T05:30:00Z",
+    "privacyLevel": "Anonymized Fit Observations"
+  },
+  {
+    "id": "ds-deepfashion2",
+    "name": "DeepFashion2 Landmark & Silhouette Ontology",
+    "type": "Garment Landmark & Geometry Prior",
+    "rowCount": 491000,
+    "status": "connected",
+    "description": "Pre-trained vision feature landmark vectors (shoulders, hemlines, collar points) for fast edge landmark mapping.",
+    "lastSync": "2026-08-23T22:00:00Z",
+    "privacyLevel": "Pre-trained Edge Landmark Weights (Zero Raw Image Storage)"
+  },
+  {
+    "id": "ds-vitonhd",
+    "name": "VITON-HD High-Resolution Garment Geometry Specs",
+    "type": "Garment Mesh & Texture Priors",
+    "rowCount": 13679,
+    "status": "connected",
+    "description": "High-fidelity garment segmentation masks and drape profiles for Bayesian elasticity calibration.",
+    "lastSync": "2026-08-23T18:00:00Z",
+    "privacyLevel": "Synthetic Landmark Reference Maps"
+  },
+  {
+    "id": "ds-india-brands",
+    "name": "Indian Apparel Sizing Reference Table (Fabindia, Biba, W, Westside)",
+    "type": "Regional Standard & Brand Specs",
+    "rowCount": 480,
+    "status": "connected",
+    "description": "Curated Indian size standard matrices (32–44 / XS–XXL) with regional torso and hip ease conversions.",
+    "lastSync": "2026-08-24T04:15:00Z",
+    "privacyLevel": "Public Brand Reference Tables"
+  },
+  {
+    "id": "ds-astm-iso",
+    "name": "ASTM D5585 / ISO 8559 Sizing Standards",
+    "type": "International Sizing Specifications",
+    "rowCount": 1240,
+    "status": "connected",
+    "description": "Global baseline anthropometric body measurement distributions for US, UK, EU, and Asian body profiles.",
+    "lastSync": "2026-08-22T10:00:00Z",
+    "privacyLevel": "Open International Standard"
+  }
+]

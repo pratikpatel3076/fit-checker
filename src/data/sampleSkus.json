@@ -1,0 +1,115 @@
+[
+  {
+    "id": "sku-drs-001",
+    "name": "Aura Silk Bias-Cut Midi Dress",
+    "category": "dresses",
+    "skuCode": "AUR-SLK-MD-01",
+    "imageUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&auto=format&fit=crop&q=80",
+    "price": 149.0,
+    "currency": "USD",
+    "fabricId": "fab_silk_satin",
+    "description": "Luxurious 100% mulberry silk charmeuse cut on the bias to drape effortlessly over curves. Features a soft cowl neckline and adjustable straps.",
+    "targetRegions": ["US", "UK", "EU", "India", "Asia"],
+    "techPack": [
+      { "size": "XS", "chest": 32.0, "waist": 25.0, "hip": 35.0, "length": 46.0, "shoulder": 13.0 },
+      { "size": "S", "chest": 34.0, "waist": 27.0, "hip": 37.0, "length": 46.5, "shoulder": 13.5 },
+      { "size": "M", "chest": 36.0, "waist": 29.0, "hip": 39.0, "length": 47.0, "shoulder": 14.0 },
+      { "size": "L", "chest": 38.0, "waist": 33.5, "hip": 41.5, "length": 47.5, "shoulder": 14.5 },
+      { "size": "XL", "chest": 41.0, "waist": 35.0, "hip": 44.5, "length": 48.0, "shoulder": 15.0 },
+      { "size": "XXL", "chest": 44.0, "waist": 38.0, "hip": 47.5, "length": 48.5, "shoulder": 15.5 }
+    ],
+    "chartId": "chart-drs-001",
+    "createdAt": "2026-08-20T10:15:00Z",
+    "status": "ready"
+  },
+  {
+    "id": "sku-top-002",
+    "name": "Artisan French Linen Relaxed Shirt",
+    "category": "tops",
+    "skuCode": "ART-LIN-SH-02",
+    "imageUrl": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=800&auto=format&fit=crop&q=80",
+    "price": 89.0,
+    "currency": "USD",
+    "fabricId": "fab_french_linen",
+    "description": "Breezy washed French linen with mother-of-pearl buttons, relaxed dropped shoulders, and a gently curved hemline.",
+    "targetRegions": ["US", "UK", "EU", "India"],
+    "techPack": [
+      { "size": "XS", "chest": 36.0, "waist": 35.0, "hip": 37.0, "length": 27.0, "shoulder": 17.0, "sleeve": 23.0 },
+      { "size": "S", "chest": 38.0, "waist": 37.0, "hip": 39.0, "length": 27.5, "shoulder": 17.5, "sleeve": 23.5 },
+      { "size": "M", "chest": 40.0, "waist": 39.0, "hip": 41.0, "length": 28.0, "shoulder": 18.0, "sleeve": 24.0 },
+      { "size": "L", "chest": 42.5, "waist": 41.5, "hip": 43.5, "length": 28.5, "shoulder": 18.5, "sleeve": 24.5 },
+      { "size": "XL", "chest": 45.5, "waist": 44.5, "hip": 46.5, "length": 29.0, "shoulder": 19.0, "sleeve": 25.0 }
+    ],
+    "chartId": "chart-top-002",
+    "createdAt": "2026-08-21T14:30:00Z",
+    "status": "ready"
+  },
+  {
+    "id": "sku-btm-003",
+    "name": "High-Rise Sculpt Flex Denim Jeans",
+    "category": "bottoms",
+    "skuCode": "SCP-FLX-DN-03",
+    "imageUrl": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=800&auto=format&fit=crop&q=80",
+    "price": 118.0,
+    "currency": "USD",
+    "fabricId": "fab_stretch_denim",
+    "description": "High-rise skinny silhouette crafted from premium dual-core stretch denim that holds shape all day with zero sagging.",
+    "targetRegions": ["US", "UK", "EU", "India", "Asia"],
+    "techPack": [
+      { "size": "XS", "chest": 0, "waist": 24.0, "hip": 34.0, "length": 39.0, "inseam": 29.0 },
+      { "size": "S", "chest": 0, "waist": 26.0, "hip": 36.0, "length": 39.5, "inseam": 29.5 },
+      { "size": "M", "chest": 0, "waist": 28.0, "hip": 38.0, "length": 40.0, "inseam": 30.0 },
+      { "size": "L", "chest": 0, "waist": 30.0, "hip": 40.5, "length": 40.5, "inseam": 30.0 },
+      { "size": "XL", "chest": 0, "waist": 33.0, "hip": 43.5, "length": 41.0, "inseam": 30.5 },
+      { "size": "XXL", "chest": 0, "waist": 36.0, "hip": 46.5, "length": 41.5, "inseam": 30.5 }
+    ],
+    "chartId": "chart-btm-003",
+    "createdAt": "2026-08-22T09:00:00Z",
+    "status": "ready"
+  },
+  {
+    "id": "sku-eth-004",
+    "name": "Zari Embroidered Anarkali Kurti",
+    "category": "ethnic",
+    "skuCode": "ZAR-ARK-KT-04",
+    "imageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800&auto=format&fit=crop&q=80",
+    "price": 125.0,
+    "currency": "USD",
+    "fabricId": "fab_chanderi_silk",
+    "description": "Floor-length royal Chanderi silk Anarkali with intricate golden zari yoke embroidery, flared kalis, and pure mulmul lining.",
+    "targetRegions": ["India", "US", "UK", "EU"],
+    "techPack": [
+      { "size": "XS", "chest": 34.0, "waist": 28.0, "hip": 40.0, "length": 48.0, "shoulder": 14.0 },
+      { "size": "S", "chest": 36.0, "waist": 30.0, "hip": 42.0, "length": 48.5, "shoulder": 14.5 },
+      { "size": "M", "chest": 38.0, "waist": 32.0, "hip": 44.0, "length": 49.0, "shoulder": 15.0 },
+      { "size": "L", "chest": 40.0, "waist": 34.0, "hip": 46.0, "length": 49.5, "shoulder": 15.5 },
+      { "size": "XL", "chest": 43.0, "waist": 37.0, "hip": 49.0, "length": 50.0, "shoulder": 16.0 },
+      { "size": "XXL", "chest": 46.0, "waist": 40.0, "hip": 52.0, "length": 50.5, "shoulder": 16.5 }
+    ],
+    "chartId": "chart-eth-004",
+    "createdAt": "2026-08-23T11:20:00Z",
+    "status": "ready"
+  },
+  {
+    "id": "sku-out-005",
+    "name": "Executive Tailored Wool-Blend Blazer",
+    "category": "outerwear",
+    "skuCode": "EXC-WOL-BL-05",
+    "imageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&auto=format&fit=crop&q=80",
+    "price": 220.0,
+    "currency": "USD",
+    "fabricId": "fab_wool_blend",
+    "description": "Double-breasted structured blazer crafted in Italian wool crepe with peaked lapels, sculpted waist, and breathable cupro lining.",
+    "targetRegions": ["US", "UK", "EU", "India", "Asia"],
+    "techPack": [
+      { "size": "XS", "chest": 34.0, "waist": 29.0, "hip": 36.0, "length": 27.0, "shoulder": 15.0, "sleeve": 23.5 },
+      { "size": "S", "chest": 36.0, "waist": 31.0, "hip": 38.0, "length": 27.5, "shoulder": 15.5, "sleeve": 24.0 },
+      { "size": "M", "chest": 38.0, "waist": 33.0, "hip": 40.0, "length": 28.0, "shoulder": 16.0, "sleeve": 24.5 },
+      { "size": "L", "chest": 40.5, "waist": 35.5, "hip": 42.5, "length": 28.5, "shoulder": 16.5, "sleeve": 25.0 },
+      { "size": "XL", "chest": 43.5, "waist": 38.5, "hip": 45.5, "length": 29.0, "shoulder": 17.0, "sleeve": 25.5 }
+    ],
+    "chartId": "chart-out-005",
+    "createdAt": "2026-08-23T16:45:00Z",
+    "status": "ready"
+  }
+]

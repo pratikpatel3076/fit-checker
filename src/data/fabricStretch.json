@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fab_silk_satin",
+    "name": "100% Mulberry Silk Satin",
+    "composition": "100% Silk (19mm Charmeuse)",
+    "stretchPercentage": 2,
+    "recoveryPercentage": 92,
+    "stretchType": "none",
+    "easeAllowance": 1.5,
+    "description": "Zero natural stretch, rigid drape on straight grain; bias cut gives slight diagonal give. Requires +1.5\" ease for comfort."
+  },
+  {
+    "id": "fab_french_linen",
+    "name": "100% French Flax Linen",
+    "composition": "100% Linen (160 GSM)",
+    "stretchPercentage": 3,
+    "recoveryPercentage": 80,
+    "stretchType": "none",
+    "easeAllowance": 2.0,
+    "description": "Crisp non-stretch breathable woven. Relaxes slightly with body heat. Requires generous 2.0\" positive ease."
+  },
+  {
+    "id": "fab_stretch_denim",
+    "name": "Sculpt-Flex Stretch Denim",
+    "composition": "92% Cotton, 6% Elastomultiester, 2% Elastane (11.5 oz)",
+    "stretchPercentage": 24,
+    "recoveryPercentage": 96,
+    "stretchType": "high",
+    "easeAllowance": -1.0,
+    "description": "Dual-core stretch technology with high recovery. Fits snugly with negative ease (-1.0\") without bagging out at knees."
+  },
+  {
+    "id": "fab_chanderi_silk",
+    "name": "Zari Chanderi Cotton-Silk",
+    "composition": "60% Cotton, 40% Degummed Silk with Metallic Zari",
+    "stretchPercentage": 1,
+    "recoveryPercentage": 88,
+    "stretchType": "none",
+    "easeAllowance": 2.5,
+    "description": "Traditional sheer, crisp handloom fabric with zero stretch. Requires 2.5\" chest/waist ease to prevent seam stress."
+  },
+  {
+    "id": "fab_wool_blend",
+    "name": "Italian Wool-Crepe Tailoring Blend",
+    "composition": "70% Virgin Wool, 28% Viscose, 2% Elastane",
+    "stretchPercentage": 8,
+    "recoveryPercentage": 94,
+    "stretchType": "low",
+    "easeAllowance": 1.2,
+    "description": "Structured suiting fabric with mechanical comfort stretch. Maintains crisp silhouette while accommodating shoulder movement."
+  },
+  {
+    "id": "fab_viscose_jersey",
+    "name": "Fluid Modal-Viscose Jersey",
+    "composition": "95% Micro-Modal, 5% Spandex (210 GSM)",
+    "stretchPercentage": 45,
+    "recoveryPercentage": 98,
+    "stretchType": "ultra",
+    "easeAllowance": -1.5,
+    "description": "Ultra-soft 4-way stretch knit. Drapes closely to body contours; designed for negative ease fit blocks."
+  },
+  {
+    "id": "fab_cotton_poplin",
+    "name": "Organic Crisp Cotton Poplin",
+    "composition": "100% Combed Organic Cotton (120 GSM)",
+    "stretchPercentage": 4,
+    "recoveryPercentage": 85,
+    "stretchType": "low",
+    "easeAllowance": 1.8,
+    "description": "Standard shirtings and summer dress fabric. Structured hand with minimal mechanical give."
+  },
+  {
+    "id": "fab_poly_crepe",
+    "name": "Recycled Poly-Georgette",
+    "composition": "97% Recycled Polyester, 3% Spandex",
+    "stretchPercentage": 12,
+    "recoveryPercentage": 95,
+    "stretchType": "medium",
+    "easeAllowance": 0.8,
+    "description": "Pebbled texture crepe with moderate horizontal stretch and high wrinkle resistance."
+  }
+]
