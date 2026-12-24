@@ -26,13 +26,13 @@ export async function getShopperRecommendation(
 
   // Adjust for fit preference
   if (profile.fitPreference === 'snug') {
-    estimatedBust += 0.5;
-    estimatedWaist += 0.5;
-    estimatedHip += 0.5;
+    estimatedBust -= 0.5;
+    estimatedWaist -= 0.5;
+    estimatedHip -= 0.5;
   } else if (profile.fitPreference === 'loose') {
-    estimatedBust -= 1.0;
-    estimatedWaist -= 1.0;
-    estimatedHip -= 1.0;
+    estimatedBust += 1.0;
+    estimatedWaist += 1.0;
+    estimatedHip += 1.0;
   }
 
   // Find best matching row in size chart
@@ -89,7 +89,7 @@ export async function getShopperRecommendation(
 
   const recommendation: ShopperRecommendation = {
     recommendedSize,
-    confidencePercent: Math.max(86, Math.min(96, bestScore)),
+    confidencePercent: Math.min(96, bestScore),
     primaryRationale,
     latencyMs: measuredLatency,
     alternativeSizes: alternatives,
@@ -97,7 +97,9 @@ export async function getShopperRecommendation(
       chestMatch: bestRow.chestMin > 0 ? `Ideal span (${bestRow.chestMin}" - ${bestRow.chestMax}")` : 'Standard proportion',
       waistMatch: `Comfort fit (${bestRow.waistMin}" - ${bestRow.waistMax}")`,
       hipMatch: `Smooth drape (${bestRow.hipMin}" - ${bestRow.hipMax}")`,
-      overallVerdict: 'High-confidence alignment (0 returns predicted)'
+      overallVerdict: bestScore >= 86
+        ? 'High-confidence alignment (0 returns predicted)'
+        : 'Low-confidence match: compare your measurements with the chart'
     },
     cached: true
   };
